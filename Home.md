@@ -1,0 +1,3 @@
+Welcome to the Amusement-kids-rides wiki!
+Our company concentrate on designing and manufacturing various types of battery facilities /swing facilities /carousel /electric facilities/bumper car/ Le bar car /VR equipment & battle robot . More than 30 items have independent patent certificate. 
+As membership of IAAPA, all products have passed ISO9001:2000 quality management system, CE certification. We professionally provide amusement rides facilities, VR equipment, battery amusement equipment and products for kids and solution for entertainment centre, play ground, shopping mall, kids’ park, theme park, amusement park, kids’ park centre, family amusement park, adventure park, fun center etc.
